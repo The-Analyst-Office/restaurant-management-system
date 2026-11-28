@@ -1,6 +1,6 @@
-# Restaurant Management System
+# Gabe's Restaurant Management System
 
-A Python object-oriented programming project modelling restaurant brands, franchise locations, menus, serving hours and customer bills.
+An object-oriented programming project modelling restaurant brands, franchise locations, menus, serving hours and customer bills.
 
 ## Features
 - Five menus across two restaurant brands and three locations.
